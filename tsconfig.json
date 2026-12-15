@@ -1,0 +1,11 @@
+{
+  // Configuración raíz: hereda la de la aplicación (src/) para que
+  // `npx tsc --noEmit` compruebe realmente todo el código fuente.
+  // vite.config.ts se comprueba aparte con tsconfig.node.json
+  // (ver el script "typecheck" de package.json).
+  "extends": "./tsconfig.app.json",
+  "compilerOptions": {
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.root.tsbuildinfo"
+  },
+  "include": ["src"]
+}

@@ -1,0 +1,87 @@
+.dt {
+  margin-bottom: 2.5rem;
+}
+
+.dt-titulo {
+  margin: 0 0 0.75rem;
+  font-size: 1.25rem;
+}
+
+.dt-scroll {
+  overflow-x: auto;
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+}
+
+.dt table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.dt th,
+.dt td {
+  padding: 0.6rem 0.8rem;
+  text-align: left;
+  vertical-align: top;
+  white-space: nowrap;
+  border-bottom: 1px solid var(--borde);
+}
+
+.dt th {
+  background: var(--fondo-cabecera);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.dt tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.dt tbody tr:hover {
+  background: var(--fondo-hover);
+}
+
+.dt tr.dt-editando {
+  background: var(--fondo-edicion);
+}
+
+.dt-vacio {
+  text-align: center;
+  color: var(--texto-suave);
+  padding: 1.5rem;
+}
+
+.dt-campo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.dt-campo input {
+  width: 9rem;
+  padding: 0.3rem 0.45rem;
+  font: inherit;
+  border: 1px solid var(--borde);
+  border-radius: 4px;
+}
+
+.dt-campo input[aria-invalid="true"] {
+  border-color: var(--error);
+  outline-color: var(--error);
+}
+
+.dt-error {
+  color: var(--error);
+  font-size: 0.8rem;
+  white-space: normal;
+  max-width: 9.5rem;
+}
+
+.dt-acciones {
+  white-space: nowrap;
+}
+
+.dt-acciones button + button {
+  margin-left: 0.4rem;
+}

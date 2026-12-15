@@ -1,0 +1,55 @@
+:root {
+  --texto: #1f2933;
+  --texto-suave: #61707f;
+  --fondo: #f7f8fa;
+  --fondo-tarjeta: #ffffff;
+  --fondo-cabecera: #eef1f5;
+  --fondo-hover: #f9fafb;
+  --fondo-edicion: #fff8e6;
+  --borde: #dde2e8;
+  --primario: #2f5fd0;
+  --primario-hover: #244bb0;
+  --error: #c62828;
+
+  font-family: system-ui, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.5;
+  color: var(--texto);
+  background: var(--fondo);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+button {
+  font: inherit;
+  padding: 0.3rem 0.8rem;
+  border: 1px solid var(--primario);
+  border-radius: 4px;
+  background: var(--primario);
+  color: #fff;
+  cursor: pointer;
+}
+
+button:hover:not(:disabled) {
+  background: var(--primario-hover);
+}
+
+button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+button.dt-secundario {
+  background: transparent;
+  color: var(--primario);
+}
+
+code {
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: 0.9em;
+}

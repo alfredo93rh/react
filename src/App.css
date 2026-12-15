@@ -1,0 +1,69 @@
+.app {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 3rem;
+}
+
+.app-cabecera {
+  margin-bottom: 2rem;
+}
+
+.app-cabecera h1 {
+  margin: 0;
+  font-size: 1.75rem;
+}
+
+.app-cabecera p {
+  margin: 0.25rem 0 0;
+  color: var(--texto-suave);
+}
+
+.app-aviso {
+  margin: 0 0 1.5rem;
+  padding: 0.6rem 0.9rem;
+  border-left: 4px solid var(--primario);
+  background: var(--fondo-tarjeta);
+  border-radius: 4px;
+}
+
+.calculadora {
+  padding: 1.25rem;
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+  background: var(--fondo-tarjeta);
+}
+
+.calculadora h2 {
+  margin: 0 0 1rem;
+  font-size: 1.25rem;
+}
+
+.calculadora-campos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.calculadora-campos label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.9rem;
+}
+
+.calculadora-campos input {
+  font: inherit;
+  padding: 0.3rem 0.45rem;
+  border: 1px solid var(--borde);
+  border-radius: 4px;
+}
+
+.calculadora-resultado {
+  margin: 1rem 0 0;
+  font-weight: 600;
+}
+
+.calculadora-error {
+  margin: 1rem 0 0;
+  color: var(--error);
+}
